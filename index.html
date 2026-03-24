@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeStep — Bolalar va Oilalar uchun Xavfsizlik Platformasi</title>
+    <meta name="description" content="SafeStep — bolalar va oilalar uchun xavfsizlikni o‘rgatadigan va yordamga yo‘naltiradigan platforma.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="ph-fill ph-shield-check"></i> SafeStep
+            </a>
+            <button class="mobile-toggle" aria-label="Menu" id="mobile-toggle">
+                <i class="ph ph-list"></i>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="#muammo" class="nav-link">Muammo</a>
+                <a href="#yechim" class="nav-link">Yechim</a>
+                <a href="#organish" class="nav-link">O‘rganish</a>
+                <a href="#ota-onalar" class="nav-link">Ota-onalar</a>
+                <a href="#impact" class="nav-link">Ta'sir</a>
+                <a href="#yordam" class="btn btn-sm btn-pink">Hozir yordam kerak</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 5. BOSH SAHIFA (Hero) -->
+        <section id="hero" class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <span class="badge">Bolalar va oilalar xavfsizligi platformasi</span>
+                    <h1 class="hero-title">Har bir bola o‘zini <span>xavfsiz</span> his qilishga haqli</h1>
+                    <p class="hero-description">SafeStep — bolalar va oilalar uchun xavfsizlikni o‘rgatadigan va yordamga yo‘naltiradigan platforma.</p>
+                    <div class="hero-buttons">
+                        <a href="#yordam" class="btn btn-blue btn-large"><i class="ph ph-lifebuoy"></i> Yordam olish</a>
+                        <a href="#muammo" class="btn btn-purple btn-large"><i class="ph ph-info"></i> Batafsil ko‘rish</a>
+                    </div>
+                    <p class="hero-hook">Ba’zan yordam sari birinchi qadam — to‘g‘ri yo‘lni bilishdir.</p>
+                </div>
+                
+                <!-- Video Blok -->
+                <div class="hero-video fade-in-up delay-1">
+                    <div class="video-wrapper">
+                        <div class="video-overlay">
+                            <button class="play-btn" aria-label="Play video"><i class="ph-fill ph-play-circle"></i></button>
+                            <h3>Ba’zi bolalar yordam so‘ray olmaydi</h3>
+                            <p>Lekin biz ularni eshitishimiz kerak.</p>
+                        </div>
+                        <img src="./images/safestep_image.jpg" alt="Xavfsizlik" class="video-poster">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. MUAMMO VA STATISTIKA -->
+        <section id="muammo" class="section problem-section bg-gray">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <h2 class="section-title">Bu shunchaki raqam emas</h2>
+                    <p class="section-subtitle">Har bir raqam ortida bir bola bor. Va har bir bola — himoyaga muhtoj.</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card fade-in-up">
+                        <div class="stat-icon text-blue"><i class="ph-fill ph-globe-hemisphere-west"></i></div>
+                        <h3 class="stat-value">1 milliard</h3>
+                        <p class="stat-desc">bola har yili zo‘ravonlikka duch keladi</p>
+                    </div>
+                    <div class="stat-card fade-in-up delay-1">
+                        <div class="stat-icon text-pink"><i class="ph-fill ph-house-line"></i></div>
+                        <h3 class="stat-value">3 dan 2</h3>
+                        <p class="stat-desc">bola uyda qattiq jazoga uchraydi</p>
+                    </div>
+                    <div class="stat-card fade-in-up delay-2">
+                        <div class="stat-icon text-purple"><i class="ph-fill ph-clock-countdown"></i></div>
+                        <h3 class="stat-value">Har 4 daqiqada</h3>
+                        <p class="stat-desc">1 bola zo‘ravonlik sabab hayotdan ayriladi</p>
+                    </div>
+                    <div class="stat-card fade-in-up delay-3">
+                        <div class="stat-icon text-blue"><i class="ph-fill ph-wifi-high"></i></div>
+                        <h3 class="stat-value">300 million</h3>
+                        <p class="stat-desc">bola internet orqali xavf ostida</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SAFESTEP YECHIMI -->
+        <section id="yechim" class="section solution-section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <h2 class="section-title">SafeStep nima qiladi?</h2>
+                </div>
+                
+                <div class="solution-grid">
+                    <div class="solution-card blue-card fade-in-up">
+                        <div class="solution-icon"><i class="ph-duotone ph-student"></i></div>
+                        <h3 class="solution-title">1. O‘rgatadi</h3>
+                        <p class="solution-desc">Bolaga xavfni tanishni o‘rgatadi</p>
+                    </div>
+                    <div class="solution-card purple-card fade-in-up delay-1">
+                        <div class="solution-icon"><i class="ph-duotone ph-compass"></i></div>
+                        <h3 class="solution-title">2. Yo‘naltiradi</h3>
+                        <p class="solution-desc">Nima qilishni aniq ko‘rsatadi</p>
+                    </div>
+                    <div class="solution-card pink-card fade-in-up delay-2">
+                        <div class="solution-icon"><i class="ph-duotone ph-first-aid-kit"></i></div>
+                        <h3 class="solution-title">3. Yordamga olib boradi</h3>
+                        <p class="solution-desc">Real yordamga ulaydi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. O‘RGANISH BO‘LIMI -->
+        <section id="organish" class="section learn-section bg-gray">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <h2 class="section-title">Xavfsizlik bilimdan boshlanadi</h2>
+                </div>
+                
+                <div class="learn-columns">
+                    <div class="learn-col kids-col fade-in-up">
+                        <div class="col-header">
+                            <div class="col-icon text-blue"><i class="ph-fill ph-smiley"></i></div>
+                            <h3>Bolalar uchun</h3>
+                        </div>
+                        <ul class="learn-list">
+                            <li>
+                                <i class="ph-bold ph-user-minus"></i>
+                                <span>Notanish odamdan ehtiyot bo‘l</span>
+                            </li>
+                            <li>
+                                <i class="ph-bold ph-shield-check"></i>
+                                <span>Internetda o‘zingni himoya qil</span>
+                            </li>
+                            <li>
+                                <i class="ph-bold ph-hands-clapping"></i>
+                                <span>Qo‘rqsang kimga aytasan?</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="learn-col parents-col fade-in-up delay-1">
+                        <div class="col-header">
+                            <div class="col-icon text-pink"><i class="ph-fill ph-users"></i></div>
+                            <h3>Ota-onalar uchun</h3>
+                        </div>
+                        <ul class="learn-list">
+                            <li>
+                                <i class="ph-bold ph-warning-circle"></i>
+                                <span>Xavotir belgilarini aniqlash</span>
+                            </li>
+                            <li>
+                                <i class="ph-bold ph-chats"></i>
+                                <span>To‘g‘ri muloqot qilish usullari</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. OTA-ONALAR UCHUN -->
+        <section id="ota-onalar" class="section parents-awareness-section">
+            <div class="container text-center">
+                <div class="awareness-box fade-in-up">
+                    <div class="awareness-icon"><i class="ph-duotone ph-heartbeat"></i></div>
+                    <h2 class="section-title">Farzandingiz xavfsizligi e’tibordan boshlanadi</h2>
+                    <p class="awareness-hook">Ba’zan bolalar so‘z bilan emas, holati bilan yordam so‘raydi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. YORDAM BO‘LIMI -->
+        <section id="yordam" class="section emergency-section">
+            <div class="container">
+                <div class="emergency-wrapper fade-in-up">
+                    <div class="emergency-content text-center">
+                        <h2 class="section-title text-white">Hozir yordam kerakmi?</h2>
+                        <p class="emergency-sub text-white-opacity">Biz sizni eshitishga va yordam berishga tayyormiz.</p>
+                        
+                        <div class="emergency-actions">
+                            <button class="btn btn-emergency btn-large"><i class="ph-fill ph-siren"></i> Yordam chaqirish</button>
+                            <button class="btn btn-outline-white btn-large"><i class="ph-fill ph-phone-call"></i> Qo‘ng‘iroq qilish</button>
+                            <button class="btn btn-outline-white btn-large"><i class="ph-fill ph-chat-circle-text"></i> Xabar yuborish</button>
+                        </div>
+                        
+                        <div class="hotlines mt-8">
+                            <h4 class="hotline-title">Tezkor Raqamlar:</h4>
+                            <div class="hotline-numbers">
+                                <span class="badge badge-hotline">102</span>
+                                <span class="badge badge-hotline">103</span>
+                                <span class="badge badge-hotline">Ishonch liniyalari</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. SAFESTEP IMPACT -->
+        <section id="impact" class="section impact-section bg-gray">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <h2 class="section-title">Biz nimani o‘zgartirmoqchimiz?</h2>
+                </div>
+                
+                <div class="impact-grid">
+                    <div class="impact-card fade-in-up">
+                        <h3 class="impact-num">10,000+</h3>
+                        <p class="impact-text"><i class="ph-fill ph-users"></i> Foydalanuvchi</p>
+                    </div>
+                    <div class="impact-card fade-in-up delay-1">
+                        <h3 class="impact-num">6,000+</h3>
+                        <p class="impact-text"><i class="ph-fill ph-smiley"></i> Bola bilim oladi</p>
+                    </div>
+                    <div class="impact-card fade-in-up delay-2">
+                        <h3 class="impact-num">4,000+</h3>
+                        <p class="impact-text"><i class="ph-fill ph-users-three"></i> Ota-ona o‘rganadi</p>
+                    </div>
+                    <div class="impact-card fade-in-up delay-3">
+                        <h3 class="impact-num">3,000+</h3>
+                        <p class="impact-text"><i class="ph-fill ph-shield-warning"></i> Bola xavfni tanishni o‘rganadi</p>
+                    </div>
+                    <div class="impact-card fade-in-up delay-4">
+                        <h3 class="impact-num">1,000+</h3>
+                        <p class="impact-text"><i class="ph-fill ph-lifebuoy"></i> Yordam holati</p>
+                    </div>
+                </div>
+                
+                <div class="impact-final text-center fade-in-up delay-5 mt-8">
+                    <p>SafeStep — bu raqamlar ortidagi hayotlarni o‘zgartiradi.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-pitch text-center fade-in-up">
+                <h3>“SafeStep — bu bolalar xavfsizligi muammosini ko‘rinadigan, tushunarli va hal qilinadigan tizimga aylantiradigan platforma.”</h3>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <i class="ph-fill ph-shield-check"></i> SafeStep
+                </div>
+                <div class="footer-links">
+                    <a href="#muammo">Muammo</a>
+                    <a href="#yechim">Yechim</a>
+                    <a href="#organish">O'rganish</a>
+                    <a href="#">Bog'lanish</a>
+                </div>
+                <p class="copyright">&copy; 2026 SafeStep. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
